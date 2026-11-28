@@ -1,0 +1,39 @@
+<idea-plugin>
+    <id>com.leotyndale.chatmemory</id>
+    <name>Chat Memory (AI History &amp; MCP)</name>
+    <vendor url="https://github.com/leotyndale">leotyndale</vendor>
+
+    <description><![CDATA[
+    Search and sync your local Cursor, Antigravity, Codex, and ChatGPT conversations directly inside Android Studio and IntelliJ IDEA.
+    <br/>
+    Powered by the open-source Rust SQLite FTS5 engine: <a href="https://github.com/leotyndale/chat-memory-mcp">chat-memory-mcp</a>.
+    <ul>
+      <li>Full-text Chinese &amp; English BM25 search across AI coding assistants</li>
+      <li>One-click local sync and side ToolWindow</li>
+      <li>Zero cloud upload, 100% local-first privacy</li>
+    </ul>
+    <hr/>
+    More open-source mobile &amp; AI tools by <a href="https://github.com/leotyndale">leotyndale</a>:
+    <a href="https://github.com/leotyndale/mobile-agent-skills">mobile-agent-skills</a> ·
+    <a href="https://github.com/leotyndale/parity-patrol">parity-patrol</a> ·
+    <a href="https://github.com/leotyndale/EnFloatingView">EnFloatingView</a>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="Chat Memory"
+                    anchor="right"
+                    factoryClass="com.leotyndale.chatmemory.ChatMemoryToolWindowFactory"/>
+    </extensions>
+
+    <actions>
+        <action id="com.leotyndale.chatmemory.SearchAction"
+                class="com.leotyndale.chatmemory.SearchChatMemoryAction"
+                text="Search AI Chat Memory..."
+                description="Search Cursor, Antigravity, Codex, and ChatGPT history via chat-memory-mcp">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl alt M"/>
+        </action>
+    </actions>
+</idea-plugin>
