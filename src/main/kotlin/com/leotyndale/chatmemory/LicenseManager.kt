@@ -11,9 +11,9 @@ import com.intellij.ui.LicensingFacade
  * subscription/trial (or local preview flag during development).
  */
 object LicenseManager {
-    // Replace with the exact product code assigned by JetBrains Marketplace when Paid/Freemium SKU is enabled.
-    const val PRODUCT_CODE = "PCHATMEMORY"
-    const val MARKETPLACE_URL = "https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e"
+    // Official JetBrains Marketplace Freemium product code for plugin 36557.
+    const val PRODUCT_CODE = "PCHATMEMORYAIHI"
+    const val MARKETPLACE_URL = "https://plugins.jetbrains.com/plugin/36557-chat-memory-ai-history--mcp-"
 
     fun isProLicensed(): Boolean {
         if (System.getProperty("chatmemory.pro.preview") == "true" ||
