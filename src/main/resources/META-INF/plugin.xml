@@ -1,23 +1,39 @@
 <idea-plugin>
     <id>com.leotyndale.chatmemory</id>
     <name>Chat Memory (AI History &amp; MCP)</name>
-    <vendor url="https://github.com/leotyndale">leotyndale</vendor>
+    <vendor url="https://tools.imuxuan.com">leotyndale</vendor>
 
     <description><![CDATA[
     Search and sync your local Cursor, Antigravity, Codex, and ChatGPT conversations directly inside Android Studio and IntelliJ IDEA.
     <br/>
     Powered by the open-source Rust SQLite FTS5 engine: <a href="https://github.com/leotyndale/chat-memory-mcp">chat-memory-mcp</a>.
+    <h3>Free (Forever)</h3>
     <ul>
       <li>Full-text Chinese &amp; English BM25 search across AI coding assistants</li>
       <li>One-click local sync and side ToolWindow</li>
       <li>Zero cloud upload, 100% local-first privacy</li>
     </ul>
+    <h3>Pro (14-Day Free Trial)</h3>
+    <ul>
+      <li>Deep 50-result cross-IDE search &amp; per-assistant source filtering</li>
+      <li>One-click secret-redacted Markdown knowledge export (auto-strips API keys, tokens &amp; emails)</li>
+    </ul>
     <hr/>
+    Free privacy-first AI &amp; developer calculators: <a href="https://tools.imuxuan.com">Imuxuan DevTools (LLM VRAM, AI Token &amp; AWS CIDR)</a><br/>
     More open-source mobile &amp; AI tools by <a href="https://github.com/leotyndale">leotyndale</a>:
     <a href="https://github.com/leotyndale/mobile-agent-skills">mobile-agent-skills</a> ·
     <a href="https://github.com/leotyndale/parity-patrol">parity-patrol</a> ·
     <a href="https://github.com/leotyndale/EnFloatingView">EnFloatingView</a>
     ]]></description>
+
+    <change-notes><![CDATA[
+    <b>0.2.0</b>
+    <ul>
+      <li>Added Chat Memory Pro (Freemium): Deep 50-result search, per-assistant source filter, and secret-redacted Markdown knowledge export</li>
+      <li>Integrated official JetBrains Marketplace LicensingFacade with 14-day free trial support</li>
+      <li>100% of existing Free search and sync capabilities preserved unchanged</li>
+    </ul>
+    ]]></change-notes>
 
     <depends>com.intellij.modules.platform</depends>
 
