@@ -37,6 +37,8 @@
 
     <depends>com.intellij.modules.platform</depends>
 
+    <product-descriptor code="PCHATMEMORYAIHI" release-date="20261205" release-version="20" optional="true"/>
+
     <extensions defaultExtensionNs="com.intellij">
         <toolWindow id="Chat Memory"
                     anchor="right"
