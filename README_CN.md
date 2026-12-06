@@ -2,13 +2,20 @@
   <a href="README.md"><img src="https://img.shields.io/badge/docs-English-38BDF8?style=flat-square" alt="English README"></a>
   <img src="https://img.shields.io/badge/Android_Studio_%7C_IntelliJ-2024.2%2B-F97316?style=flat-square" alt="JetBrains Platform">
   <img src="https://img.shields.io/badge/license-MIT-10B981?style=flat-square" alt="MIT License">
+  <a href="https://m8ven.ai/mcp/leotyndale-chat-memory-jetbrains-tv4kf4?s=readme"><img src="https://m8ven.ai/badge/mcp/leotyndale-chat-memory-jetbrains-tv4kf4?v=7f90feee6eaca738ef7976b7f6462c0b" alt="M8ven Score"></a>
 </p>
 
 # Chat Memory（JetBrains / Android Studio 插件）
 
 **直接在 Android Studio 与 IntelliJ IDEA 中，中英文全文检索并同步 Cursor、Antigravity、Codex 与 ChatGPT 的本地历史对话。**
 
-由累计 **61,584+ 下载量**的 [JetBrains 开发者主页](https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e) 作者开源维护，底层由 [`chat-memory-mcp`](https://github.com/leotyndale/chat-memory-mcp) 强力驱动。
+由累计 **61,800+ 下载量**的 [JetBrains 开发者主页](https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e) 作者开源维护，底层由 [`chat-memory-mcp`](https://github.com/leotyndale/chat-memory-mcp) 强力驱动。
+
+---
+
+## 更多本地优先免费开发者工具
+
+- [Imuxuan DevTools (`tools.imuxuan.com`)](https://tools.imuxuan.com/) — 纯浏览器本地运行的大模型显存计算器、Token 成本对比与云架构辅助工具。
 
 ---
 

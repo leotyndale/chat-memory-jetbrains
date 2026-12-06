@@ -3,13 +3,14 @@
   <img src="https://img.shields.io/badge/Android_Studio_%7C_IntelliJ-2024.2%2B-F97316?style=flat-square" alt="JetBrains Platform">
   <img src="https://img.shields.io/badge/license-MIT-10B981?style=flat-square" alt="MIT License">
   <a href="README_CN.md"><img src="https://img.shields.io/badge/docs-中文文档-6366F1?style=flat-square" alt="中文文档"></a>
+  <a href="https://m8ven.ai/mcp/leotyndale-chat-memory-jetbrains-tv4kf4?s=readme"><img src="https://m8ven.ai/badge/mcp/leotyndale-chat-memory-jetbrains-tv4kf4?v=7f90feee6eaca738ef7976b7f6462c0b" alt="M8ven Score"></a>
 </p>
 
 # Chat Memory (JetBrains / Android Studio Plugin)
 
 **Search and sync your Cursor, Antigravity, Codex, and ChatGPT history directly inside Android Studio & IntelliJ IDEA.**
 
-Built by [leotyndale](https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e) (61,584+ JetBrains Marketplace downloads across 5 Android/Kotlin developer plugins), powered by [`chat-memory-mcp`](https://github.com/leotyndale/chat-memory-mcp).
+Built by [leotyndale](https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e) (61,800+ JetBrains Marketplace downloads across 6 Android/Kotlin developer plugins), powered by [`chat-memory-mcp`](https://github.com/leotyndale/chat-memory-mcp).
 
 ---
 
@@ -18,6 +19,10 @@ Built by [leotyndale](https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86
 - **Side ToolWindow (`Chat Memory`)**: Instant Chinese & English BM25 full-text search and 1-click `Sync`.
 - **Quick Action (`Ctrl+Alt+M` / `Tools → Search AI Chat Memory...`)**: Search historical solutions without leaving Android Studio or IntelliJ.
 - **Zero Cloud Upload**: Calls the local Rust `chat-memory-mcp` binary (`SQLite FTS5` + `jieba-rs`).
+
+## Related Free Local-First Developer Tools
+
+- [Imuxuan DevTools (`tools.imuxuan.com`)](https://tools.imuxuan.com/) — Privacy-first browser-only calculators for LLM VRAM sizing, AI API token cost comparison, and AWS VPC CIDR planning.
 
 ## Build Locally
 
