@@ -15,7 +15,10 @@
 
 ## 更多本地优先免费开发者工具
 
-- [Imuxuan DevTools (`tools.imuxuan.com`)](https://tools.imuxuan.com/) — 纯浏览器本地运行的大模型显存计算器、Token 成本对比与云架构辅助工具。
+- [Imuxuan DevTools (`tools.imuxuan.com`)](https://tools.imuxuan.com/) — 纯浏览器本地运行：
+  - [DeepSeek-R1 / V3 显存计算器](https://tools.imuxuan.com/deepseek-vram-calculator/) 与 [开源大模型 VRAM 选型大厅](https://tools.imuxuan.com/vram-calculator/)（含 KV Cache 精确计算与 `vLLM`/`llama.cpp`/`Ollama` 启动命令）
+  - [AI Token 与 API 成本对比计算器](https://tools.imuxuan.com/ai-token-calculator/)
+  - [Android DP / SP / PX 换算器](https://tools.imuxuan.com/android-dp-converter/) 与 [AWS VPC CIDR 规划器](https://tools.imuxuan.com/aws-vpc-cidr-calculator/)
 
 ---
 

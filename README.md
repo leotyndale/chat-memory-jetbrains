@@ -22,7 +22,10 @@ Built by [leotyndale](https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86
 
 ## Related Free Local-First Developer Tools
 
-- [Imuxuan DevTools (`tools.imuxuan.com`)](https://tools.imuxuan.com/) — Privacy-first browser-only calculators for LLM VRAM sizing, AI API token cost comparison, and AWS VPC CIDR planning.
+- [Imuxuan DevTools (`tools.imuxuan.com`)](https://tools.imuxuan.com/) — Privacy-first browser-only calculators:
+  - [DeepSeek-R1 & V3 VRAM Calculator](https://tools.imuxuan.com/deepseek-vram-calculator/) & [Open-Weight LLM VRAM Hub](https://tools.imuxuan.com/vram-calculator/) (KV cache math + `vLLM`/`llama.cpp`/`Ollama` CLI flags)
+  - [AI Token Counter & API Cost Calculator](https://tools.imuxuan.com/ai-token-calculator/)
+  - [Android DP / SP / PX Converter](https://tools.imuxuan.com/android-dp-converter/) & [AWS VPC CIDR Calculator](https://tools.imuxuan.com/aws-vpc-cidr-calculator/)
 
 ## Build Locally
 
