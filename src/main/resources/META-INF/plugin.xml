@@ -27,7 +27,7 @@
     ]]></description>
 
     <change-notes><![CDATA[
-    <b>0.2.0</b>
+    <b>1.0.0</b>
     <ul>
       <li>Added Chat Memory Pro (Freemium): Deep 50-result search, per-assistant source filter, and secret-redacted Markdown knowledge export</li>
       <li>Integrated official JetBrains Marketplace LicensingFacade with 14-day free trial support</li>
@@ -37,7 +37,7 @@
 
     <depends>com.intellij.modules.platform</depends>
 
-    <product-descriptor code="PCHATMEMORYAIHI" release-date="20261205" release-version="20" optional="true"/>
+    <product-descriptor code="PCHATMEMORYAIHI" release-date="20261209" release-version="10" optional="true"/>
 
     <extensions defaultExtensionNs="com.intellij">
         <toolWindow id="Chat Memory"
