@@ -33,9 +33,10 @@ object LicenseManager {
             """
             "$featureName" is a Chat Memory Pro feature.
 
-            Pro includes ($2.90/mo or $24/yr, 14-day free trial):
+            Pro includes ($3.90/mo or $35/yr Individual; $14.90/seat/mo Organization, 14-day free trial):
             • Deep 50-result cross-IDE search & source filtering (Cursor / Antigravity / Codex / ChatGPT)
-            • One-click secret-redacted Markdown knowledge export
+            • One-click secret-redacted Markdown knowledge export (incl. GCC PDPL preset)
+            • Read-only MCP bridge config & local index health check
             • 100% local-first privacy (zero cloud upload)
 
             All core Free search & sync features remain free forever.

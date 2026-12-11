@@ -32,6 +32,7 @@ class ChatMemoryToolWindowFactory : ToolWindowFactory {
         val sourceBox = ComboBox(arrayOf("All Sources", "cursor", "antigravity", "codex", "chatgpt"))
         val deepCheck = JBCheckBox("Deep Search (50 · Pro)", false)
         val exportBtn = JButton("Export .md (Pro)")
+        val mcpBtn = JButton("MCP Bridge (Pro)")
 
         var lastQuery = ""
         var lastOutput = ""
@@ -42,7 +43,7 @@ class ChatMemoryToolWindowFactory : ToolWindowFactory {
             wrapStyleWord = true
             text = "Enter keywords above to search Cursor, Antigravity, Codex & ChatGPT history via chat-memory-mcp.\n\n" +
                 "Free: BM25 full-text search (top 15) + 1-click Sync.\n" +
-                "Pro: Deep 50-result search, source filtering & secret-redacted Markdown export."
+                "Pro: Deep 50-result search, source filtering, secret-redacted Markdown export & read-only MCP bridge."
         }
 
         fun runAsync(vararg args: String) {
@@ -101,6 +102,7 @@ class ChatMemoryToolWindowFactory : ToolWindowFactory {
 
         queryField.addActionListener { searchBtn.doClick() }
         syncBtn.addActionListener { runAsync("sync") }
+        mcpBtn.addActionListener { McpBridgeService.copyReadOnlyMcpConfig(project) }
 
         btnBar.add(searchBtn)
         btnBar.add(syncBtn)
@@ -110,6 +112,7 @@ class ChatMemoryToolWindowFactory : ToolWindowFactory {
         proBar.add(sourceBox)
         proBar.add(deepCheck)
         proBar.add(exportBtn)
+        proBar.add(mcpBtn)
 
         header.add(topBar, BorderLayout.NORTH)
         header.add(proBar, BorderLayout.SOUTH)
