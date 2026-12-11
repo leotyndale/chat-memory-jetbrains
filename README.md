@@ -12,6 +12,10 @@
 
 Built by [leotyndale](https://plugins.jetbrains.com/vendor/5cabccf2-2c7c-4ea4-86e7-afdd99659b7e) (61,800+ JetBrains Marketplace downloads across 6 Android/Kotlin developer plugins), powered by [`chat-memory-mcp`](https://github.com/leotyndale/chat-memory-mcp).
 
+> **MIT Open-Source Core vs. Production & Enterprise Sanitization Kit**
+> - **MIT Open-Source Core (This Plugin)**: Local-first ToolWindow search, `Ctrl+Alt+M` quick lookup, and 1-click sync—free forever.
+> - **Production & Enterprise Sanitization Kit**: Need scheduled lock-free IDE backups, 40+ deterministic secret/PII redaction rules for safe bug-report exports, and an OpenSSF SAFE-MCP audit checklist? Explore the [Local-First AI Coding Privacy & Sanitization Kit](https://tools.imuxuan.com/chat-memory/?utm_source=github&utm_medium=readme&utm_campaign=chat-memory-jetbrains).
+
 ---
 
 ## Features
