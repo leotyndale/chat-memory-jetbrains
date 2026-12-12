@@ -13,7 +13,7 @@
       <li>One-click local sync and side ToolWindow</li>
       <li>Zero cloud upload, 100% local-first privacy</li>
     </ul>
-    <h3>Pro ($3.90/mo or $35/yr · 14-Day Free Trial)</h3>
+    <h3>Pro ($3.90/mo or $39/yr · 14-Day Free Trial)</h3>
     <ul>
       <li>Deep 50-result cross-IDE search &amp; per-assistant source filtering</li>
       <li>One-click secret-redacted Markdown knowledge export (standard &amp; GCC PDPL presets)</li>
@@ -31,7 +31,7 @@
     <b>1.0.1</b>
     <ul>
       <li>Added Read-Only MCP Bridge (Pro) with off-EDT index health verification and one-click config copy</li>
-      <li>Unified Pro pricing copy ($3.90/mo or $35/yr Individual; $14.90/seat/mo Organization) across UI and Marketplace listing</li>
+      <li>Unified Pro pricing copy ($3.90/mo or $39/yr Individual; $14.90/seat/mo or $149/seat/yr Organization) across UI and Marketplace listing</li>
       <li>100% of existing Free search and sync capabilities preserved unchanged</li>
     </ul>
     <b>1.0.0</b>
